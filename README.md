@@ -1,6 +1,6 @@
 # Galaxy
 
-A dark Omarchy theme built from photographs of an aircraft in flight. The palette takes its charcoal and silver grays from the fuselage, steel blue and gold yellow from the stripe on the tail, and brick red and blue from the flag on the tail.
+A dark Omarchy theme built from photographs of an Super Galaxy. The palette takes its charcoal and silver grays from the fuselage, steel blue and gold yellow from the stripe on the tail, and brick red and blue from the flag on the tail.
 
 ## Install
 
